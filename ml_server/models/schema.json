@@ -1,0 +1,25 @@
+{
+  "model_name": "SVM-RBF (thyroid)",
+  "timestamp": "20251028_000845",
+  "features": [
+    "tsh",
+    "t3",
+    "tt4",
+    "t4u",
+    "fti"
+  ],
+  "target_mapping": {
+    "normal": 0,
+    "abnormal": 1
+  },
+  "preprocessing": {
+    "imputer": "median",
+    "scaler": "standard"
+  },
+  "best_params": {
+    "clf__C": 10,
+    "clf__class_weight": null,
+    "clf__gamma": "scale"
+  },
+  "cv_scoring": "roc_auc"
+}

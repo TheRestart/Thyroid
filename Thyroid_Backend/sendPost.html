@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>간단 POST 요청</title>
+</head>
+<body>
+  <button id="sendBtn">POST 요청 보내기</button>
+
+  <script>
+    document.getElementById("sendBtn").addEventListener("click", () => {
+      fetch("http://34.61.113.204:8000/api/data", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ count: 5 })
+      })
+      .then(response => response.text())
+      .then(data => {
+        alert("서버 응답: " + data);
+        console.log("서버 응답:", data);
+      })
+      .catch(error => {
+        alert("에러 발생: " + error);
+        console.error("에러:", error);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# ---- Python / Django ----
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+db.sqlite3
+.env
+
+# ---- React / Node ----
+node_modules/
+dist/
+.env.local
+.env.development.local
+.env.production.local
+
+# ---- ML / 기타 ----
+*.ipynb_checkpoints
+__pycache__/
+*.model
+*.h5
+*.pkl
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
