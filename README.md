@@ -1,3 +1,8 @@
+# Thyroid
+갑상선 서비스 [react/django/flask]
+
+
+
 # Thyroid Disease Prediction System
 
 갑상선 질환 진단을 위한 풀스택 웹 애플리케이션입니다.
@@ -381,4 +386,4 @@ services:
 ---
 
 **작성일**: 2025-11-03
-**최종 수정**: 2025-11-03
+**최종 수정**: 2025-11-04
